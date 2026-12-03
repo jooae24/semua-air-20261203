@@ -6,7 +6,7 @@ import { join } from "node:path";
 
 const LIMIT = 140;
 const ENTRY =
-  "Tidak — air hujan, air mata, dan air matamu saat tagihan datang itu tiga zat berbeda yang kebetulan sama-sama basah.";
+  "Tidak — air hujan jatuh dari langit, air mata jatuh karena tagihan PLN; sama-sama basah, tapi yang satu bikin adem, yang satu bikin nangis.";
 
 const chars = [...ENTRY].length;
 if (ENTRY.trim().length === 0) throw new Error("entry is empty");
